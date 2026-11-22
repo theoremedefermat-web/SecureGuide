@@ -50,7 +50,13 @@
 .kit-form{background:#0E2C3B;border:1px solid #24495B;border-radius:14px;padding:18px;max-width:560px}
 .kit-form .sg-form input{font:inherit;font-size:17px;padding:14px 15px;border-radius:9px;border:1.5px solid #3C6476;background:#fff;color:#0E1C24}
 .kit-form .sg-form button{font-family:var(--wide);font-stretch:112%;font-weight:800;text-transform:uppercase;font-size:15.5px;letter-spacing:.02em;border:0;cursor:pointer;background:var(--signal);color:var(--signal-ink);padding:14px 20px;border-radius:9px;box-shadow:0 4px 0 #B07A12;flex:1 1 200px}
-.kit-form .note{margin:10px 0 0;font-size:13.5px;color:#9FBAC6}
+.kit-form .note{margin:10px 0 0;font-size:14px;color:#9FBAC6}
+.kit-form .note b{color:#EAF3F7;font-weight:600}
+.kit-form .entry__label{display:block;width:100%;margin:0 0 2px;font-size:16px;font-weight:600;color:#EAF3F7}
+.kit-steps{list-style:none;padding:0;margin:0 0 6px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:st}
+.kit-steps li{counter-increment:st;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 18px 60px;position:relative;font-size:15.5px;line-height:1.45}
+.kit-steps li:before{content:counter(st);position:absolute;left:18px;top:16px;width:30px;height:30px;border-radius:50%;background:var(--signal);color:var(--signal-ink);font-family:var(--wide);font-weight:900;display:grid;place-items:center}
+.kit-steps b{display:block;margin-bottom:2px}
 .kit-vis{position:relative;height:460px}
 .kit-vis img{position:absolute;width:54%;height:auto;border-radius:4px 10px 10px 4px;box-shadow:0 30px 50px -18px rgba(0,0,0,.65)}
 .kit-vis .p1{left:4%;top:10px;transform:rotate(-5deg);z-index:2}
@@ -73,14 +79,14 @@
 .kit-end{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px 18px;margin:48px auto 10px;max-width:720px}
 .kit-end .kit-form{margin:16px auto 0;text-align:left;background:var(--night)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .kit-c b{color:var(--signal)}}
-@media (max-width:860px){.kit-in{grid-template-columns:1fr;gap:28px}.kit-hero{padding-top:22px}.kit-hero h1{font-size:28px;margin:8px 0 10px}.kit-lead{font-size:16.5px;margin-bottom:16px}.kit-vis{height:270px;max-width:380px;margin:0 auto;width:100%}.kit-vis img{width:44%}.kit-vis .p1{left:12%}.kit-vis .p5{right:10%;top:30px}.kit-badge{left:4%;top:190px}.kit-grid{grid-template-columns:1fr 1fr}.kit-why{grid-template-columns:1fr}}
+@media (max-width:860px){.kit-steps{grid-template-columns:1fr}.kit-in{grid-template-columns:1fr;gap:28px}.kit-hero{padding-top:22px}.kit-hero h1{font-size:28px;margin:8px 0 10px}.kit-lead{font-size:16.5px;margin-bottom:16px}.kit-vis{height:270px;max-width:380px;margin:0 auto;width:100%}.kit-vis img{width:44%}.kit-vis .p1{left:12%}.kit-vis .p5{right:10%;top:30px}.kit-badge{left:4%;top:190px}.kit-grid{grid-template-columns:1fr 1fr}.kit-why{grid-template-columns:1fr}}
 @media (max-width:480px){.kit-grid{grid-template-columns:1fr}.kit-hero{padding-top:18px}.kit-vis{height:240px}.kit-badge{top:170px}.kit-form{padding:14px}}
 </style>
 <header class="kit-hero"><div class="kit-in">
 <div>
-<span class="kicker">Kit gratuit · PDF · édition octobre 2026</span>
+<span class="kicker">Kit gratuit · PDF de 6 pages</span>
 <h1>Les arnaques du moment tiennent en <em>6 pages</em></h1>
-<p class="kit-lead">Faux conseiller bancaire, faux email Wero, validation itsme, faux proche sur WhatsApp : recevez le kit qui explique chaque piège et le bon réflexe, en France, en Belgique et au Luxembourg.</p>
+<p class="kit-lead">Faux conseiller bancaire, faux email Wero, faux proche sur WhatsApp : chaque piège et le bon réflexe, expliqués simplement.</p>
 <div class="kit-form" id="kit-form">
 <div class="sib-form sg-form">
 <style>
@@ -107,7 +113,7 @@
 <form id="sib-form" data-redirect="/kit/merci/" method="POST" action="https://962d435b.sibforms.com/serve/MUIFANcggFG-Toxcwrulv87nZ6NM5kg7gbaoer8v1BHz0B0KM_dsq3Vwr6Uu8Q1l7wOLiartPsriOlYkNulSsVaoWn3sg5qrDPaBjMYf6pi5pkiIHIf9mSqjzue-uVixwde64JRJLXh_dVSL-f6gvQPGhXITFlxt31x-RDJSf2erAnQ4dEFXJt3QY7zWYqL1uqdJ0GwdHdGwedWMAA==" data-type="subscription">
 <div class="sib-input sib-form-block" style="display:contents">
 <div class="form__entry entry_block" style="display:contents">
-<label class="entry__label" for="EMAIL" data-required="*" hidden>Adresse email</label>
+<label class="entry__label" for="EMAIL" data-required="*">Votre adresse email :</label>
 <div class="entry__field"><input class="input" type="email" id="EMAIL" name="EMAIL" autocomplete="email" value="" placeholder="votre@email.fr" data-required="true" required></div>
 <label class="entry__error entry__error--primary"></label>
 </div>
@@ -150,7 +156,7 @@ var AUTOHIDE=Boolean(0);
 })();
 </script>
 </div>
-<p class="note">Gratuit. Vous recevez aussi le Radar des arnaques chaque dimanche. Désinscription en un clic.</p>
+<p class="note"><b>Le PDF arrive par email dans quelques minutes.</b> Gratuit. Vous recevez aussi le Radar des arnaques le dimanche. Votre adresse n'est jamais revendue. Désinscription en un clic.</p>
 </div>
 <ul class="kit-pts">
 <li>Les 6 arnaques qui circulent en ce moment, décryptées simplement</li>
@@ -165,7 +171,13 @@ var AUTOHIDE=Boolean(0);
 </div>
 </div></header>
 <main class="kit-main">
-<h2 class="kit-h">Ce que contient le kit</h2>
+<h2 class="kit-h">Comment ça marche</h2>
+<ol class="kit-steps">
+<li><b>Vous indiquez votre email</b>C'est la seule information demandée.</li>
+<li><b>Le PDF arrive dans votre boîte</b>Quelques minutes après. Pensez à regarder dans les spams.</li>
+<li><b>Chaque dimanche, le Radar</b>Les nouvelles arnaques de la semaine en 2 minutes de lecture.</li>
+</ol>
+<h2 class="kit-h" style="margin-top:40px">Ce que contient le kit</h2>
 <div class="kit-grid">
 <div class="kit-c"><b>3</b><h3>Les leviers de l'escroc</h3><p>Urgence, autorité, secret : le scénario commun à toutes les arnaques, et les 5 choses qu'une banque ne demande jamais.</p></div>
 <div class="kit-c"><b>6</b><h3>Arnaques décryptées</h3><p>Tirées du Radar et des alertes de la police, de Safeonweb et de Cybermalveillance, avec le réflexe pour chacune.</p></div>
