@@ -142,7 +142,8 @@ def kit_form():
     f = f.replace('<form id="sib-form" ', '<form id="sib-form" data-redirect="/kit/merci/" ', 1)
     f = f.replace("Merci ! Le prochain Radar arrive dimanche.",
                   'C\'est envoyé ! <a href="/kit/merci/">Ouvrez votre kit ici</a>.')
-    assert "Recevoir le kit gratuit" in f and "/kit/merci/" in f
+    f = f.replace('data-required="*" hidden>Adresse email</label>', 'data-required="*">Votre adresse email :</label>', 1)
+    assert "Recevoir le kit gratuit" in f and "/kit/merci/" in f and "Votre adresse email :" in f
     return f
 
 FOOT = f'''<footer class="foot"><div class="foot-in">
