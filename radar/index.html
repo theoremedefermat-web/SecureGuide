@@ -93,6 +93,10 @@ h2{font-family:var(--wide);font-stretch:108%;font-weight:800;letter-spacing:-.01
 .f:focus-visible,.btn:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
 
 .alerts{display:flex;flex-direction:column;gap:14px}
+.day{font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:10px 0 -4px;display:flex;align-items:center;gap:10px}
+.day:first-child{margin-top:0}
+.alert .date{display:none}
+.day::after{content:"";flex:1;height:1px;background:var(--line)}
 .alert{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 20px 18px 24px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
 .alert::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--sev)}
 .meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
@@ -278,11 +282,18 @@ var AUTOHIDE=Boolean(0);
 <script>
 const ALERTS=window.ALERTS||[];
 const L={crit:["Critique","--crit"],warn:["Élevé","--warn"],info:["Pros & TPE","--ok"]};
+// Dates du Radar au format « 25 nov. 2026 » ou « 1er nov. 2026 » : on les lit pour trier et regrouper les alertes par jour.
+const MOIS=["janv","févr","mars","avr","mai","juin","juil","août","sept","oct","nov","déc"];
+function day(s){const m=/^(\d+)(?:er)?\s+([^\s.]+)\.?\s+(\d{4})$/.exec((s||"").trim());const k=m?MOIS.indexOf(m[2].toLowerCase()):-1;return k<0?null:new Date(+m[3],k,+m[1])}
+const LONG=new Intl.DateTimeFormat("fr-FR",{weekday:"long",day:"numeric",month:"long"});
 function draw(f){
   const box=document.getElementById("alerts");box.replaceChildren();
-  const list=ALERTS.filter(a=>f==="all"||a.c.includes(f));
+  const list=ALERTS.filter(a=>f==="all"||a.c.includes(f)).map(a=>({a,d:day(a.date)})).sort((x,y)=>(y.d||0)-(x.d||0));
   if(!list.length){const p=document.createElement("p");p.className="empty";p.textContent="Aucune alerte pour ce pays cette semaine.";box.append(p);return}
-  list.forEach(a=>{
+  let last;
+  list.forEach(({a,d})=>{
+    const key=d?d.getTime():"?";
+    if(key!==last){last=key;const h=document.createElement("h3");h.className="day";const t=d?LONG.format(d):a.date;h.textContent=t.charAt(0).toUpperCase()+t.slice(1);box.append(h)}
     const el=document.createElement("article");el.className="alert";el.style.setProperty("--sev",`var(${L[a.lvl][1]})`);
     el.innerHTML=`<div class="meta"><span class="lvl"></span>${a.c.map(()=>'<span class="ctry"></span>').join("")}<span class="date"></span></div><h3></h3><div class="bait"></div><div class="rows"><div class="row trap"><b>Le piège</b><p class="tr"></p></div><div class="row do"><b>Le bon réflexe</b><p class="dd"></p></div></div><div class="src">Source : <a target="_blank" rel="noopener"></a></div>`;
     el.querySelector(".lvl").textContent=L[a.lvl][0];
