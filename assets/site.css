@@ -185,3 +185,6 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .eb-free-grid b{font-family:var(--wide);font-stretch:108%;font-weight:800;font-size:17px}
 .eb-free-grid span{color:var(--muted);font-size:15px}
 @media (max-width:640px){.eb-free-grid{grid-template-columns:1fr}}
+.art .illus{margin:1.4em 0 1.8em}
+.art .illus img{display:block;width:100%;height:auto;border-radius:14px}
+
