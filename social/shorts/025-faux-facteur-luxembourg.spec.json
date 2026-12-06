@@ -1,0 +1,449 @@
+{
+ "out": "025-faux-facteur-luxembourg",
+ "dir": "s025",
+ "label": "ALERTE ARNAQUE",
+ "speed": 1.04,
+ "sentences": [
+  {
+   "wav": "t1.wav",
+   "gap": 0.45,
+   "subs": [
+    [
+     0,
+     0.98,
+     "Voici une arnaque",
+     [
+      "arnaque"
+     ]
+    ],
+    [
+     1.12,
+     null,
+     "qui a vidé les comptes d’une dame âgée au Luxembourg.",
+     [
+      "vidé",
+      "âgée"
+     ]
+    ]
+   ]
+  },
+  {
+   "wav": "t2.wav",
+   "gap": 0.35,
+   "subs": [
+    [
+     0,
+     2.64,
+     "Un homme sonne. Il se dit facteur.",
+     [
+      "facteur."
+     ]
+    ],
+    [
+     2.92,
+     5.24,
+     "Il reste de petits frais à payer pour un colis.",
+     [
+      "frais"
+     ]
+    ],
+    [
+     5.52,
+     null,
+     "Mais « uniquement par virement ».",
+     [
+      "virement"
+     ]
+    ]
+   ]
+  },
+  {
+   "wav": "t3.wav",
+   "gap": 0.35,
+   "subs": [
+    [
+     0,
+     1.16,
+     "La dame le laisse entrer.",
+     [
+      "entrer."
+     ]
+    ],
+    [
+     1.44,
+     null,
+     "Et se connecte à sa banque devant lui.",
+     [
+      "banque"
+     ]
+    ]
+   ]
+  },
+  {
+   "wav": "t4.wav",
+   "gap": 0.35,
+   "subs": [
+    [
+     0,
+     1.59,
+     "Il prend plusieurs milliers d’euros.",
+     [
+      "milliers"
+     ]
+    ],
+    [
+     1.87,
+     null,
+     "Et deux cartes bancaires, avec leurs codes.",
+     [
+      "cartes",
+      "codes."
+     ]
+    ]
+   ]
+  },
+  {
+   "wav": "t5.wav",
+   "gap": 0.35,
+   "subs": [
+    [
+     0,
+     null,
+     "Puis il retire de l’argent au distributeur.",
+     [
+      "distributeur."
+     ]
+    ]
+   ]
+  },
+  {
+   "wav": "t6.wav",
+   "gap": 0.6,
+   "subs": [
+    [
+     0,
+     0.95,
+     "Le réflexe :",
+     [
+      "réflexe"
+     ]
+    ],
+    [
+     1.23,
+     3.95,
+     "ne vous connectez jamais à votre banque devant un inconnu.",
+     [
+      "jamais",
+      "banque",
+      "inconnu."
+     ]
+    ],
+    [
+     4.23,
+     null,
+     "Et ne donnez jamais vos codes.",
+     [
+      "jamais",
+      "codes."
+     ]
+    ]
+   ]
+  },
+  {
+   "wav": "t7.wav",
+   "gap": 0.35,
+   "subs": [
+    [
+     0,
+     1.36,
+     "Pensez à vos voisins âgés.",
+     [
+      "voisins"
+     ]
+    ],
+    [
+     1.64,
+     null,
+     "Parlez-leur de cette arnaque.",
+     [
+      "arnaque."
+     ]
+    ]
+   ]
+  }
+ ],
+ "images": [],
+ "scenes": [
+  {
+   "type": "img",
+   "src": "img3.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.35
+   ],
+   "move": "in",
+   "s": 1,
+   "o": 0,
+   "es": 2,
+   "eo": 0,
+   "tint": "red"
+  },
+  {
+   "type": "tag",
+   "text": "⚠ FAUX FACTEUR",
+   "sub": "Niederwampach, Luxembourg · déc. 2026",
+   "s": 1,
+   "o": 0.05,
+   "es": 2,
+   "eo": 0
+  },
+  {
+   "type": "img",
+   "src": "img1.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.15
+   ],
+   "move": "in",
+   "s": 2,
+   "o": 0,
+   "es": 3,
+   "eo": 0
+  },
+  {
+   "type": "tag",
+   "text": "📦 « LE FACTEUR »",
+   "sub": "frais de colis, par virement",
+   "s": 2,
+   "o": 0.05,
+   "es": 3,
+   "eo": 0
+  },
+  {
+   "type": "img",
+   "src": "img3.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.2
+   ],
+   "move": "in",
+   "s": 3,
+   "o": 0,
+   "es": 4,
+   "eo": 0
+  },
+  {
+   "type": "stamp",
+   "text": "BANQUE<br>OUVERTE",
+   "sub": "devant un inconnu",
+   "s": 3,
+   "o": 1.44,
+   "es": 4,
+   "eo": 0
+  },
+  {
+   "type": "img",
+   "src": "img2.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.2
+   ],
+   "move": "in",
+   "tint": "red",
+   "s": 4,
+   "o": 0,
+   "es": 5,
+   "eo": 0
+  },
+  {
+   "type": "tag",
+   "text": "💳 2 CARTES + CODES",
+   "sub": "et plusieurs milliers d’euros",
+   "s": 4,
+   "o": 0.05,
+   "es": 5,
+   "eo": 0
+  },
+  {
+   "type": "img",
+   "src": "img2.jpg",
+   "crop": [
+    0.55,
+    0.45,
+    1.6
+   ],
+   "move": "out",
+   "tint": "dark",
+   "s": 5,
+   "o": 0,
+   "es": 6,
+   "eo": 0
+  },
+  {
+   "type": "tag",
+   "text": "POLICE GRAND-DUCALE",
+   "sub": "via L'essentiel, déc. 2026",
+   "s": 5,
+   "o": 0.05,
+   "es": 6,
+   "eo": 0
+  },
+  {
+   "type": "rules",
+   "kicker": "LE RÉFLEXE",
+   "big": "JAMAIS",
+   "bigSize": 150,
+   "bigAt": 1.13,
+   "items": [
+    [
+     "✗",
+     "Pas de banque en ligne devant un inconnu",
+     1.33
+    ],
+    [
+     "✗",
+     "Ne donnez jamais vos cartes ni vos codes",
+     4.33
+    ],
+    [
+     "✓",
+     "Doute ? Police 113, Worldline 49 10 10",
+     5.630000000000001
+    ]
+   ],
+   "s": 6,
+   "o": 0,
+   "es": 7,
+   "eo": 1.5899999999999999
+  }
+ ],
+ "fx": [
+  {
+   "s": 1,
+   "o": 0,
+   "sfx": "boom",
+   "flash": "#fff"
+  },
+  {
+   "s": 1,
+   "o": 0.05,
+   "sfx": "glitch",
+   "glitch": 0.4,
+   "shake": [
+    0.35,
+    16
+   ]
+  },
+  {
+   "s": 2,
+   "o": -0.05,
+   "sfx": "whoosh",
+   "flash": "#fff"
+  },
+  {
+   "s": 3,
+   "o": -0.05,
+   "sfx": "whoosh",
+   "flash": "#fff"
+  },
+  {
+   "s": 4,
+   "o": -0.05,
+   "sfx": "whoosh",
+   "flash": "#fff"
+  },
+  {
+   "s": 5,
+   "o": -0.05,
+   "sfx": "whoosh",
+   "flash": "#fff"
+  },
+  {
+   "s": 2,
+   "o": 0.05,
+   "sfx": "dingdong"
+  },
+  {
+   "s": 3,
+   "o": 1.44,
+   "sfx": "impact",
+   "shake": [
+    0.55,
+    26
+   ],
+   "flash": "#fff"
+  },
+  {
+   "s": 4,
+   "o": 0.05,
+   "sfx": "pop"
+  },
+  {
+   "s": 5,
+   "o": -0.05,
+   "sfx": "boom",
+   "flash": "#000"
+  },
+  {
+   "s": 5,
+   "o": 0.05,
+   "sfx": "pop"
+  },
+  {
+   "s": 6,
+   "o": -1.5,
+   "sfx": "riser"
+  },
+  {
+   "s": 6,
+   "o": -0.05,
+   "sfx": "whoosh",
+   "flash": "#fff"
+  },
+  {
+   "s": 6,
+   "o": 1.13,
+   "sfx": "impact",
+   "shake": [
+    0.45,
+    20
+   ]
+  },
+  {
+   "s": 6,
+   "o": 1.33,
+   "sfx": "pop"
+  },
+  {
+   "s": 6,
+   "o": 4.33,
+   "sfx": "pop"
+  },
+  {
+   "s": 7,
+   "o": 1.5399999999999998,
+   "sfx": "whoosh",
+   "flash": "#fff"
+  }
+ ],
+ "quiet": [
+  [
+   4,
+   -0.05,
+   5,
+   -0.1
+  ]
+ ],
+ "cta": {
+  "kicker": "GUIDE ANTI-ARNAQUE · GRATUIT",
+  "title": "Le kit <em>anti-arnaques</em> 2026",
+  "url": "www.secureguide.fr/kit",
+  "sub": "Parlez-en à vos voisins âgés.",
+  "offset": 1.5899999999999999,
+  "sentence": 7
+ }
+}

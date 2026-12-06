@@ -1,0 +1,442 @@
+{
+ "out": "027-colis-bloque-9-99",
+ "dir": "s027",
+ "label": "ALERTE ARNAQUE",
+ "speed": 1.04,
+ "sentences": [
+  {
+   "wav": "t1.wav",
+   "gap": 0.45,
+   "subs": [
+    [
+     0,
+     0.61,
+     "Attention,",
+     [
+      "Attention,"
+     ]
+    ],
+    [
+     0.75,
+     null,
+     "voici une arnaque à 9,99 €.",
+     [
+      "9,99",
+      "€."
+     ]
+    ]
+   ]
+  },
+  {
+   "wav": "t2.wav",
+   "gap": 0.35,
+   "subs": [
+    [
+     0,
+     2.91,
+     "Un email au nom de DHL, Amazon ou Netflix.",
+     [
+      "DHL,",
+      "Amazon",
+      "Netflix."
+     ]
+    ],
+    [
+     3.19,
+     null,
+     "« Votre colis est bloqué : payez 9,99 €. »",
+     [
+      "bloqué",
+      "9,99",
+      "€."
+     ]
+    ]
+   ]
+  },
+  {
+   "wav": "t3.wav",
+   "gap": 0.35,
+   "subs": [
+    [
+     0,
+     2.31,
+     "Sur la fausse page, vous tapez votre carte.",
+     [
+      "carte."
+     ]
+    ],
+    [
+     2.59,
+     null,
+     "Mais elle sert à payer un vrai marchand inconnu.",
+     [
+      "marchand",
+      "inconnu."
+     ]
+    ]
+   ]
+  },
+  {
+   "wav": "t4.wav",
+   "gap": 0.35,
+   "subs": [
+    [
+     0,
+     1.95,
+     "Un compte client est créé à votre nom.",
+     [
+      "compte"
+     ]
+    ],
+    [
+     2.23,
+     null,
+     "Et des abonnements peuvent ensuite être prélevés.",
+     [
+      "abonnements"
+     ]
+    ]
+   ]
+  },
+  {
+   "wav": "t5.wav",
+   "gap": 0.35,
+   "subs": [
+    [
+     0,
+     null,
+     "Cette campagne vise beaucoup la France et la Belgique.",
+     [
+      "France",
+      "Belgique."
+     ]
+    ]
+   ]
+  },
+  {
+   "wav": "t6.wav",
+   "gap": 0.6,
+   "subs": [
+    [
+     0,
+     0.95,
+     "Le réflexe :",
+     [
+      "réflexe"
+     ]
+    ],
+    [
+     1.23,
+     3.12,
+     "ne payez jamais via un lien reçu.",
+     [
+      "jamais"
+     ]
+    ],
+    [
+     3.4,
+     null,
+     "Et lisez le nom du bénéficiaire avant de valider.",
+     [
+      "bénéficiaire"
+     ]
+    ]
+   ]
+  },
+  {
+   "wav": "t7.wav",
+   "gap": 0.35,
+   "subs": [
+    [
+     0,
+     1.75,
+     "Vérifiez vos relevés ce soir.",
+     [
+      "relevés"
+     ]
+    ],
+    [
+     2.03,
+     null,
+     "Le guide est sur secureguide.fr.",
+     [
+      "guide"
+     ]
+    ]
+   ]
+  }
+ ],
+ "images": [],
+ "scenes": [
+  {
+   "type": "img",
+   "src": "img2.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.35
+   ],
+   "move": "in",
+   "s": 1,
+   "o": 0,
+   "es": 2,
+   "eo": 0,
+   "tint": "red"
+  },
+  {
+   "type": "tag",
+   "text": "⚠ COLIS BLOQUÉ",
+   "sub": "France et Belgique · nov. 2026",
+   "s": 1,
+   "o": 0.05,
+   "es": 2,
+   "eo": 0
+  },
+  {
+   "type": "img",
+   "src": "img1.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.15
+   ],
+   "move": "in",
+   "s": 2,
+   "o": 0,
+   "es": 3,
+   "eo": 0
+  },
+  {
+   "type": "chat",
+   "title": "« DHL »",
+   "icon": "📦",
+   "items": [
+    [
+     "in",
+     "Votre colis est bloqué. Frais de 9,99 € à régler 👉 [lien]",
+     3.19,
+     true
+    ]
+   ],
+   "s": 2,
+   "o": 0,
+   "es": 3,
+   "eo": 0
+  },
+  {
+   "type": "img",
+   "src": "img2.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.2
+   ],
+   "move": "in",
+   "s": 3,
+   "o": 0,
+   "es": 4,
+   "eo": 0
+  },
+  {
+   "type": "confirm",
+   "title": "Paiement des frais",
+   "sub": "Numéro de carte · date · code",
+   "btn": "Payer 9,99 €",
+   "presses": [
+    2.29
+   ],
+   "s": 3,
+   "o": 0,
+   "es": 4,
+   "eo": 0
+  },
+  {
+   "type": "img",
+   "src": "img3.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.2
+   ],
+   "move": "in",
+   "tint": "red",
+   "s": 4,
+   "o": 0,
+   "es": 5,
+   "eo": 0
+  },
+  {
+   "type": "stamp",
+   "text": "ABONNEMENTS<br>CACHÉS",
+   "sub": "prélevés ensuite",
+   "s": 4,
+   "o": 2.23,
+   "es": 5,
+   "eo": 0
+  },
+  {
+   "type": "img",
+   "src": "img3.jpg",
+   "crop": [
+    0.55,
+    0.45,
+    1.6
+   ],
+   "move": "out",
+   "tint": "dark",
+   "s": 5,
+   "o": 0,
+   "es": 6,
+   "eo": 0
+  },
+  {
+   "type": "tag",
+   "text": "CAMPAGNE « CHECKOUTSWITCH »",
+   "sub": "Gen Threat Labs · L'informatique.org",
+   "s": 5,
+   "o": 0.05,
+   "es": 6,
+   "eo": 0
+  },
+  {
+   "type": "rules",
+   "kicker": "LE RÉFLEXE",
+   "big": "PAS DE LIEN",
+   "bigSize": 110,
+   "bigAt": 1.13,
+   "items": [
+    [
+     "✗",
+     "Ne payez jamais via un lien reçu",
+     1.33
+    ],
+    [
+     "✓",
+     "Lisez le nom du bénéficiaire",
+     3.5
+    ],
+    [
+     "✓",
+     "Petits débits de 3 à 20 € ? Alerte",
+     4.8
+    ]
+   ],
+   "s": 6,
+   "o": 0,
+   "es": 7,
+   "eo": 1.9799999999999998
+  }
+ ],
+ "fx": [
+  {
+   "s": 1,
+   "o": 0,
+   "sfx": "boom",
+   "flash": "#fff"
+  },
+  {
+   "s": 1,
+   "o": 0.05,
+   "sfx": "glitch",
+   "glitch": 0.4,
+   "shake": [
+    0.35,
+    16
+   ]
+  },
+  {
+   "s": 2,
+   "o": -0.05,
+   "sfx": "whoosh",
+   "flash": "#fff"
+  },
+  {
+   "s": 3,
+   "o": -0.05,
+   "sfx": "whoosh",
+   "flash": "#fff"
+  },
+  {
+   "s": 4,
+   "o": -0.05,
+   "sfx": "whoosh",
+   "flash": "#fff"
+  },
+  {
+   "s": 5,
+   "o": -0.05,
+   "sfx": "whoosh",
+   "flash": "#fff"
+  },
+  {
+   "s": 2,
+   "o": 3.19,
+   "sfx": "msg"
+  },
+  {
+   "s": 3,
+   "o": 2.29,
+   "sfx": "tick"
+  },
+  {
+   "s": 4,
+   "o": 2.23,
+   "sfx": "impact",
+   "shake": [
+    0.55,
+    26
+   ],
+   "flash": "#fff"
+  },
+  {
+   "s": 5,
+   "o": 0.05,
+   "sfx": "pop"
+  },
+  {
+   "s": 6,
+   "o": -1.5,
+   "sfx": "riser"
+  },
+  {
+   "s": 6,
+   "o": -0.05,
+   "sfx": "whoosh",
+   "flash": "#fff"
+  },
+  {
+   "s": 6,
+   "o": 1.13,
+   "sfx": "impact",
+   "shake": [
+    0.45,
+    20
+   ]
+  },
+  {
+   "s": 6,
+   "o": 1.33,
+   "sfx": "pop"
+  },
+  {
+   "s": 6,
+   "o": 3.5,
+   "sfx": "pop"
+  },
+  {
+   "s": 7,
+   "o": 1.9299999999999997,
+   "sfx": "whoosh",
+   "flash": "#fff"
+  }
+ ],
+ "quiet": [],
+ "cta": {
+  "kicker": "GUIDE ANTI-ARNAQUE · GRATUIT",
+  "title": "Le kit <em>anti-arnaques</em> 2026",
+  "url": "www.secureguide.fr/kit",
+  "sub": "Vérifiez vos relevés ce soir.",
+  "offset": 1.9799999999999998,
+  "sentence": 7
+ }
+}

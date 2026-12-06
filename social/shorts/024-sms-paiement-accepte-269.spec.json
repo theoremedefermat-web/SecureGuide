@@ -1,0 +1,450 @@
+{
+ "out": "024-sms-paiement-accepte-269",
+ "dir": "s024",
+ "label": "ALERTE ARNAQUE",
+ "speed": 1.04,
+ "sentences": [
+  {
+   "wav": "t1.wav",
+   "gap": 0.45,
+   "subs": [
+    [
+     0,
+     0.61,
+     "Attention,",
+     [
+      "Attention,"
+     ]
+    ],
+    [
+     0.75,
+     null,
+     "voici une nouvelle arnaque par SMS.",
+     [
+      "nouvelle",
+      "SMS."
+     ]
+    ]
+   ]
+  },
+  {
+   "wav": "t2.wav",
+   "gap": 0.35,
+   "subs": [
+    [
+     0,
+     2.45,
+     "« Paiement accepté : 269 €. »",
+     [
+      "269",
+      "€."
+     ]
+    ],
+    [
+     2.59,
+     3.71,
+     "Pour un service sans nom.",
+     [
+      "nom."
+     ]
+    ],
+    [
+     3.99,
+     null,
+     "« Pour y accéder ou l’annuler », un lien.",
+     [
+      "lien."
+     ]
+    ]
+   ]
+  },
+  {
+   "wav": "t3.wav",
+   "gap": 0.35,
+   "subs": [
+    [
+     0,
+     1.4,
+     "Le paiement n’existe pas.",
+     [
+      "n’existe"
+     ]
+    ],
+    [
+     1.68,
+     null,
+     "Le but : vous faire peur, pour que vous cliquiez.",
+     [
+      "peur,"
+     ]
+    ]
+   ]
+  },
+  {
+   "wav": "t4.wav",
+   "gap": 0.35,
+   "subs": [
+    [
+     0,
+     1.53,
+     "Le lien mène à une fausse page.",
+     [
+      "lien",
+      "fausse"
+     ]
+    ],
+    [
+     1.81,
+     null,
+     "Elle demande vos données bancaires.",
+     [
+      "bancaires."
+     ]
+    ]
+   ]
+  },
+  {
+   "wav": "t5.wav",
+   "gap": 0.35,
+   "subs": [
+    [
+     0,
+     2.43,
+     "La gendarmerie de Saône-et-Loire diffuse l’alerte.",
+     [
+      "gendarmerie"
+     ]
+    ],
+    [
+     2.71,
+     null,
+     "Des variantes circulent au nom d’Amazon.",
+     [
+      "nom"
+     ]
+    ]
+   ]
+  },
+  {
+   "wav": "t6.wav",
+   "gap": 0.6,
+   "subs": [
+    [
+     0,
+     0.95,
+     "Le réflexe :",
+     [
+      "réflexe"
+     ]
+    ],
+    [
+     1.23,
+     2.24,
+     "ne cliquez pas.",
+     [
+      "cliquez"
+     ]
+    ],
+    [
+     2.52,
+     null,
+     "Ouvrez vous-même l’application de votre banque.",
+     [
+      "vous-même"
+     ]
+    ]
+   ]
+  },
+  {
+   "wav": "t7.wav",
+   "gap": 0.35,
+   "subs": [
+    [
+     0,
+     1.61,
+     "Ce SMS est arrivé chez vous ?",
+     [
+      "SMS"
+     ]
+    ],
+    [
+     1.75,
+     null,
+     "Supprimez-le, et envoyez cette vidéo à vos proches.",
+     [
+      "Supprimez-le,"
+     ]
+    ]
+   ]
+  }
+ ],
+ "images": [],
+ "scenes": [
+  {
+   "type": "img",
+   "src": "img1.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.35
+   ],
+   "move": "in",
+   "s": 1,
+   "o": 0,
+   "es": 2,
+   "eo": 0,
+   "tint": "red"
+  },
+  {
+   "type": "tag",
+   "text": "⚠ NOUVELLE ARNAQUE",
+   "sub": "SMS · France · déc. 2026",
+   "s": 1,
+   "o": 0.05,
+   "es": 2,
+   "eo": 0
+  },
+  {
+   "type": "img",
+   "src": "img1.jpg",
+   "crop": [
+    0.5,
+    0.45,
+    1.2
+   ],
+   "move": "in",
+   "s": 2,
+   "o": 0,
+   "es": 3,
+   "eo": 0
+  },
+  {
+   "type": "chat",
+   "title": "SMS",
+   "icon": "💬",
+   "items": [
+    [
+     "in",
+     "Paiement accepte : 269 EUR. Pour y acceder ou l’annuler : [lien]",
+     0.2,
+     true
+    ]
+   ],
+   "s": 2,
+   "o": 0,
+   "es": 3,
+   "eo": 0
+  },
+  {
+   "type": "img",
+   "src": "img3.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "move": "in",
+   "s": 3,
+   "o": 0,
+   "es": 4,
+   "eo": 0
+  },
+  {
+   "type": "stamp",
+   "text": "PAIEMENT<br>FICTIF",
+   "sub": "aucun débit réel",
+   "s": 3,
+   "o": 0.2,
+   "es": 4,
+   "eo": 0
+  },
+  {
+   "type": "img",
+   "src": "img2.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.2
+   ],
+   "move": "in",
+   "tint": "red",
+   "s": 4,
+   "o": 0,
+   "es": 5,
+   "eo": 0
+  },
+  {
+   "type": "tag",
+   "text": "💳 FAUSSE PAGE",
+   "sub": "elle demande votre carte",
+   "s": 4,
+   "o": 0.05,
+   "es": 5,
+   "eo": 0
+  },
+  {
+   "type": "img",
+   "src": "img2.jpg",
+   "crop": [
+    0.55,
+    0.4,
+    1.6
+   ],
+   "move": "out",
+   "tint": "dark",
+   "s": 5,
+   "o": 0,
+   "es": 6,
+   "eo": 0
+  },
+  {
+   "type": "tag",
+   "text": "GENDARMERIE 71",
+   "sub": "Saône-et-Loire · via Selectra",
+   "s": 5,
+   "o": 0.05,
+   "es": 6,
+   "eo": 0
+  },
+  {
+   "type": "rules",
+   "kicker": "LE RÉFLEXE",
+   "big": "NE CLIQUEZ PAS",
+   "bigSize": 76,
+   "bigAt": 1.13,
+   "items": [
+    [
+     "✗",
+     "Ne cliquez pas sur le lien",
+     1.33
+    ],
+    [
+     "✓",
+     "Vérifiez dans l’appli de votre banque",
+     2.62
+    ],
+    [
+     "✓",
+     "Transférez le SMS au 33700",
+     3.92
+    ]
+   ],
+   "s": 6,
+   "o": 0,
+   "es": 7,
+   "eo": 1.7
+  }
+ ],
+ "fx": [
+  {
+   "s": 1,
+   "o": 0,
+   "sfx": "boom",
+   "flash": "#fff"
+  },
+  {
+   "s": 1,
+   "o": 0.05,
+   "sfx": "glitch",
+   "glitch": 0.4,
+   "shake": [
+    0.35,
+    16
+   ]
+  },
+  {
+   "s": 2,
+   "o": -0.05,
+   "sfx": "whoosh",
+   "flash": "#fff"
+  },
+  {
+   "s": 3,
+   "o": -0.05,
+   "sfx": "whoosh",
+   "flash": "#fff"
+  },
+  {
+   "s": 4,
+   "o": -0.05,
+   "sfx": "whoosh",
+   "flash": "#fff"
+  },
+  {
+   "s": 5,
+   "o": -0.05,
+   "sfx": "whoosh",
+   "flash": "#fff"
+  },
+  {
+   "s": 2,
+   "o": 0.2,
+   "sfx": "msg"
+  },
+  {
+   "s": 3,
+   "o": 0.2,
+   "sfx": "impact",
+   "shake": [
+    0.55,
+    26
+   ],
+   "flash": "#fff"
+  },
+  {
+   "s": 4,
+   "o": 0.05,
+   "sfx": "pop"
+  },
+  {
+   "s": 5,
+   "o": 0.05,
+   "sfx": "pop"
+  },
+  {
+   "s": 6,
+   "o": -1.5,
+   "sfx": "riser"
+  },
+  {
+   "s": 6,
+   "o": -0.05,
+   "sfx": "whoosh",
+   "flash": "#fff"
+  },
+  {
+   "s": 6,
+   "o": 1.13,
+   "sfx": "impact",
+   "shake": [
+    0.45,
+    20
+   ]
+  },
+  {
+   "s": 6,
+   "o": 1.33,
+   "sfx": "pop"
+  },
+  {
+   "s": 6,
+   "o": 2.62,
+   "sfx": "pop"
+  },
+  {
+   "s": 7,
+   "o": 1.65,
+   "sfx": "whoosh",
+   "flash": "#fff"
+  }
+ ],
+ "quiet": [],
+ "cta": {
+  "kicker": "GUIDE ANTI-ARNAQUE · GRATUIT",
+  "title": "Le kit <em>anti-arnaques</em> 2026",
+  "url": "www.secureguide.fr/kit",
+  "sub": "Envoyez-la à vos proches.",
+  "offset": 1.7,
+  "sentence": 7
+ }
+}
