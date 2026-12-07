@@ -121,6 +121,7 @@ Dernière mise à jour : 15/11/2026.
   - 03/11 : n°11, le faux livreur (`011-faux-livreur.*`) ;
   - 04/11 : n°12, les faux pompiers et le calendrier (`012-faux-pompiers-calendrier.*`).
 - **Programmés le 07/12** : Shorts n°23 à 27 du 7 au 11/12 à 17 h (itsme compte bloqué, SMS 269 €, faux facteur LU, fausses pubs deepfake, colis bloqué 9,99 €) ; posts Facebook du 7 au 11/12 à 10 h (faux gendarme et coursier, faux facteur, quiz deepfake, cartes copiées en Alsace, SMS 269 €). Newsletter Radar n°8 : campagne Brevo n°18 programmée le 07/12 à 9 h (20 inscrits).
+- **Prononciation d’« itsme »** (07/12) : à l’anglaise. Dans phrases.json, écrire « itse mi » côté voix (Hortense lisait « it’s me » à la française). Le n°23 a été refait et reprogrammé le 07/12 à 17 h, l’ancien supprimé.
 - **Pas de publicité payante** (décision de Stéphane, 07/12) : ne jamais booster un post ni relancer de campagne Meta.
 - **Style demandé (03/11)** : intro « Attention, voici une nouvelle arnaque… », outro différente à chaque Short.
 - **Shorts n°13 à 17** (tirés du Radar n°4, specs générées par `specs5.js`, programmés le 10/11 à 17 h) : 11/11 SMS contrôle technique, 12/11 faux agent LuxTrust et la carte, 13/11 mule financière, 14/11 fuite Pluxee, 15/11 faux « service fraude » Arkéa. Après le 15/11, rien n’est prêt.
