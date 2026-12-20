@@ -1,0 +1,14 @@
+🚨 Alerte : fuite de données chez E.Leclerc.
+
+Le 19 décembre, E.Leclerc a prévenu les titulaires de sa carte de fidélité : après une cyberattaque, leurs nom, date de naissance, adresse, téléphone, email et numéro de carte ont fuité. Selon l’enseigne, ni les données bancaires, ni le code secret, ni le mot de passe ne sont touchés. (Source : Ouest-France, 19 décembre 2026)
+
+⚠️ Le danger : un faux message ou un faux appel « Leclerc » qui connaît votre nom et votre adresse.
+
+✅ Le réflexe :
+1. Ne cliquez sur aucun lien « Leclerc » reçu par message.
+2. Ne donnez jamais un code ni vos coordonnées bancaires.
+3. Une question ? Appelez vous-même Allo E.Leclerc au 09 69 32 42 52.
+
+👉 Mail Leclerc, que faire ? https://secureguide.fr/guides/mail-leclerc-fuite-donnees-carte-fidelite-arnaque/?utm_source=facebook&utm_medium=organic&utm_campaign=posts
+
+#Leclerc #fuitededonnées #arnaque #prévention
