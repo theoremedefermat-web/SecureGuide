@@ -3,3 +3,4 @@ __pycache__/
 apercu-temoignages/
 .claude/settings.local.json
 *.apercu.mp4
+social/edu/*.wav

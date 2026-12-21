@@ -1,24 +1,131 @@
 {
   "title": "Fuite de données Leclerc : le vrai danger",
-  "audio": "leclerc-fuite.m4a",
+  "audio": "leclerc-fuite.wav",
   "source": "Source : Ouest-France, 19/12/2026",
   "scenes": [
-    { "label": "Alerte", "text": "Vous avez reçu un mail de Leclerc qui parle d'une fuite de données ? Pas de panique. Je vous explique en quarante secondes.",
-      "title": "Mail Leclerc « fuite de données »", "sub": "Pas de panique : on vous explique.", "icon": "mail" },
-    { "label": "Ce qui s'est passé", "text": "Le 18 décembre, quelqu'un a accédé sans autorisation au fichier des cartes de fidélité E.Leclerc. Nom, adresse, date de naissance, téléphone, email… Mais selon l'enseigne, aucune donnée bancaire.",
+    {
+      "label": "Alerte",
+      "text": "Vous avez reçu un mail de Leclerc qui parle d'une fuite de données ? Pas de panique. Je vous explique en quarante secondes.",
+      "title": "Mail Leclerc « fuite de données »",
+      "sub": "Pas de panique : on vous explique.",
+      "icon": "mail"
+    },
+    {
+      "label": "Ce qui s'est passé",
+      "text": "Le 18 décembre, quelqu'un a accédé sans autorisation au fichier des cartes de fidélité E.Leclerc. Nom, adresse, date de naissance, téléphone, email… Mais selon l'enseigne, aucune donnée bancaire.",
       "title": "18 décembre : le fichier fidélité consulté",
-      "items": [ {"t": "Nom, adresse", "at": "Nom", "k": "bad"}, {"t": "Date de naissance", "at": "naissance", "k": "bad"}, {"t": "Téléphone, email", "at": "téléphone", "k": "bad"}, {"t": "Données bancaires", "at": "bancaire", "k": "ok"} ] },
-    { "label": "Le vrai danger", "text": "Le vrai danger, c'est la suite. Attendez-vous à un faux bon d'achat « pour s'excuser », à un faux conseiller qui connaît votre nom et votre adresse, ou à un faux SMS de colis.",
+      "items": [
+        {
+          "t": "Nom, adresse",
+          "at": "Nom",
+          "k": "bad"
+        },
+        {
+          "t": "Date de naissance",
+          "at": "naissance",
+          "k": "bad"
+        },
+        {
+          "t": "Téléphone, email",
+          "at": "téléphone",
+          "k": "bad"
+        },
+        {
+          "t": "Données bancaires",
+          "at": "bancaire",
+          "k": "ok"
+        }
+      ]
+    },
+    {
+      "label": "Le vrai danger",
+      "text": "Le vrai danger, c'est la suite. Attendez-vous à un faux bon d'achat « pour s'excuser », à un faux conseiller qui connaît votre nom et votre adresse, ou à un faux SMS de colis.",
       "title": "Les 3 pièges qui vont suivre",
-      "items": [ {"t": "Faux bon d'achat « d'excuse »", "at": "bon", "k": "num"}, {"t": "Faux conseiller bien informé", "at": "conseiller", "k": "num"}, {"t": "Faux SMS de colis", "at": "SMS", "k": "num"} ] },
-    { "label": "À retenir", "text": "Retenez une seule chose : connaître vos informations ne prouve rien. Elles ont justement été volées.",
-      "big": "Connaître vos infos ne prouve rien.", "sub": "Elles ont justement été volées." },
-    { "label": "Le bon réflexe", "text": "Ne cliquez sur aucun lien. C'est vous qui contactez Leclerc ou votre banque, jamais l'inverse.",
+      "items": [
+        {
+          "t": "Faux bon d'achat « d'excuse »",
+          "at": "bon",
+          "k": "num"
+        },
+        {
+          "t": "Faux conseiller bien informé",
+          "at": "conseiller",
+          "k": "num"
+        },
+        {
+          "t": "Faux SMS de colis",
+          "at": "SMS",
+          "k": "num"
+        }
+      ]
+    },
+    {
+      "label": "À retenir",
+      "text": "Retenez une seule chose : connaître vos informations ne prouve rien. Elles ont justement été volées.",
+      "big": "Connaître vos infos ne prouve rien.",
+      "sub": "Elles ont justement été volées."
+    },
+    {
+      "label": "Le bon réflexe",
+      "text": "Ne cliquez sur aucun lien. C'est vous qui contactez Leclerc ou votre banque, jamais l'inverse.",
       "title": "Le bon réflexe",
-      "items": [ {"t": "Aucun lien cliqué", "at": "lien", "k": "ok"}, {"t": "C'est VOUS qui appelez", "at": "contactez", "k": "ok"} ] },
-    { "label": "Petit conseil", "text": "Petit conseil : si le code de votre carte de fidélité est votre date de naissance, changez-le.",
-      "title": "Code de carte = date de naissance ?", "sub": "Changez-le.", "icon": "card" },
-    { "label": "Partagez", "text": "Partagez cette vidéo à un proche qui a une carte Leclerc. Et retrouvez le guide complet sur SecureGuide point F R.",
-      "big": "Partagez à un proche", "sub": "Guide complet sur secureguide.fr", "outro": true }
-  ]
+      "items": [
+        {
+          "t": "Aucun lien cliqué",
+          "at": "lien",
+          "k": "ok"
+        },
+        {
+          "t": "C'est VOUS qui appelez",
+          "at": "contactez",
+          "k": "ok"
+        }
+      ]
+    },
+    {
+      "label": "Petit conseil",
+      "text": "Petit conseil : si le code de votre carte de fidélité est votre date de naissance, changez-le.",
+      "title": "Code de carte = date de naissance ?",
+      "sub": "Changez-le.",
+      "icon": "card"
+    },
+    {
+      "label": "Partagez",
+      "text": "Partagez cette vidéo à un proche qui a une carte Leclerc. Et retrouvez le guide complet sur SecureGuide point F R.",
+      "big": "Partagez à un proche",
+      "sub": "Guide complet sur secureguide.fr",
+      "outro": true
+    }
+  ],
+  "bounds": [
+    [
+      0.3,
+      6.52
+    ],
+    [
+      7.22,
+      18.72
+    ],
+    [
+      19.42,
+      29.74
+    ],
+    [
+      30.44,
+      37.29
+    ],
+    [
+      37.99,
+      43.51
+    ],
+    [
+      44.21,
+      51.04
+    ],
+    [
+      51.74,
+      58.01
+    ]
+  ],
+  "voix": "Voix de Stéphane clonée (Chatterbox multilingue, local) à partir d'un extrait de 37 s"
 }

@@ -27,7 +27,7 @@ if (hasAudio) {
   // Voix nettoyée : coupe-bas, débruitage léger, présence, compression douce.
   ff(['-i', audioIn, '-af', 'highpass=f=80,afftdn=nf=-25,equalizer=f=3000:t=q:w=1.2:g=2.5,acompressor=threshold=-22dB:ratio=2.5:attack=8:release=120,loudnorm=I=-16:TP=-1.5',
     '-ar', '44100', '-ac', '2', voice]);
-  const log = execFileSync('ffmpeg', ['-i', voice, '-af', 'silencedetect=noise=-38dB:d=0.55', '-f', 'null', '-'], { stdio: ['ignore', 'ignore', 'pipe'] }).toString();
+  const log = require('child_process').spawnSync('ffmpeg', ['-i', voice, '-af', 'silencedetect=noise=-38dB:d=0.55', '-f', 'null', '-']).stderr.toString();
   const st = [...log.matchAll(/silence_start: ([\d.]+)/g)].map(m => +m[1]);
   const en = [...log.matchAll(/silence_end: ([\d.]+)/g)].map(m => +m[1]);
   const total = probe(voice);
@@ -36,7 +36,9 @@ if (hasAudio) {
   sil = sil.sort((x, y) => (y[1] - y[0]) - (x[1] - x[0])).slice(0, N - 1).sort((x, y) => x[0] - y[0]);
   const head = (st[0] !== undefined && st[0] < 0.05) ? en[0] : 0;
   const tail = (st.length && (en[st.length - 1] ?? total) >= total - 0.05) ? st[st.length - 1] : total;
-  if (sil.length === N - 1) {
+  if (Array.isArray(S.bounds) && S.bounds.length === N) { // bornes connues (voix générée scène par scène)
+    bounds = S.bounds;
+  } else if (sil.length === N - 1) {
     bounds = S.scenes.map((_, i) => [i ? sil[i - 1][1] : head, i < N - 1 ? sil[i][0] : tail]);
   } else { // repli : au prorata des caractères
     console.warn(`! ${sil.length} silences trouvés pour ${N - 1} attendus : découpage au prorata du texte.`);
