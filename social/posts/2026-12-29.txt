@@ -1,0 +1,13 @@
+🔐 Le bon réflexe de la semaine : activez la double authentification.
+
+Fuites chez Darty, Proximus, TotalEnergies : des noms et des emails de clients circulent. Si un pirate trouve aussi votre mot de passe, la double authentification l’empêche d’entrer : il lui faut une seconde preuve, sur votre téléphone. La CNIL recommande de l’activer « chaque fois qu’un service le propose ». (Source : CNIL)
+
+✅ En pratique :
+1. Commencez par votre email principal.
+2. Réglages, rubrique « Sécurité » ou « Connexion ».
+3. Le code par SMS, c’est mieux que rien. Une application d’authentification, c’est mieux.
+4. Un code reçu ne se donne à personne, jamais.
+
+👉 SMS, application ou clé : notre comparatif https://secureguide.fr/guides/double-authentification-sms-application-cle/?utm_source=facebook&utm_medium=organic&utm_campaign=posts
+
+#doubleauthentification #cybersécurité #arnaque #prévention

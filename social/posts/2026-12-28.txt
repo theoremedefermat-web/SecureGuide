@@ -1,0 +1,13 @@
+🚨 Alerte : vous allez peut-être recevoir un faux SMS « amende impayée ».
+
+Le 24 décembre, un pirate a diffusé des données liées à 2,7 millions d’amendes payées en ligne. Le parquet de Paris a ouvert une enquête et le ministère de l’Intérieur a suspendu le paiement en ligne des contraventions. Les fichiers contiendraient des références d’amendes et des montants : un faux message peut donc citer de vrais détails. (Source : Le Monde Informatique, décembre 2026)
+
+✅ Le réflexe :
+1. Ne payez jamais une amende via un lien reçu par SMS ou par email.
+2. Vérifiez à partir de votre avis officiel.
+3. Ne donnez aucun code reçu par SMS.
+4. Transférez le SMS suspect au 33700.
+
+👉 SMS « amende impayée », que faire ? https://secureguide.fr/guides/sms-amende-antai-impayee-arnaque/?utm_source=facebook&utm_medium=organic&utm_campaign=posts
+
+#ANTAI #amende #arnaque #prévention
